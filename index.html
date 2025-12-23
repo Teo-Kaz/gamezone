@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Tu tienda de videojuegos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="catalogo.css">
+    <link rel="stylesheet" href="producto.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Botón de retroceso -->
+            <button class="back-btn" id="back-btn" style="display: none;">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            
+            <!-- Logo -->
+            <a href="#inicio" class="logo" data-page="home">
+                <i class="fas fa-gamepad"></i>
+                Game<span>Zone</span>
+            </a>
+            
+            <button class="mobile-menu-toggle" aria-label="Menú principal">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#inicio" class="nav-link" data-page="home">
+                            <i class="fas fa-home"></i>
+                            <span>Inicio</span>
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="#catalogo" class="nav-link" data-page="catalogo">
+                            <i class="fas fa-th-large"></i>
+                            <span>Catálogo</span>
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="#catalogo/nintendo" class="dropdown-link" data-categoria="nintendo">
+                                <i class="fas fa-gamepad"></i>
+                                <span>Nintendo</span>
+                            </a>
+                            <a href="#catalogo/playstation" class="dropdown-link" data-categoria="playstation">
+                                <i class="fab fa-playstation"></i>
+                                <span>PlayStation</span>
+                            </a>
+                            <a href="#catalogo/xbox" class="dropdown-link" data-categoria="xbox">
+                                <i class="fab fa-xbox"></i>
+                                <span>Xbox</span>
+                            </a>
+                            <a href="#catalogo/pc" class="dropdown-link" data-categoria="pc">
+                                <i class="fas fa-desktop"></i>
+                                <span>PC</span>
+                            </a>
+                        </div>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="#ofertas" class="nav-link" data-page="ofertas">
+                            <i class="fas fa-fire"></i>
+                            <span>Ofertas</span>
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="#exclusivo" class="nav-link" data-page="exclusivo">
+                            <i class="fas fa-crown"></i>
+                            <span>Exclusivos</span>
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="#masvendidos" class="nav-link" data-page="masvendidos">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Más Vendidos</span>
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="#soporte" class="nav-link" data-page="soporte">
+                            <i class="fas fa-headset"></i>
+                            <span>Soporte</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-wrapper">
+                    <input type="text" class="search-bar" placeholder="Buscar juegos...">
+                    <button class="search-icon-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <div class="search-results"></div>
+                </div>
+                
+                <button class="action-btn login-btn" id="login-btn">
+                    <i class="fas fa-user"></i>
+                </button>
+                
+                <button class="action-btn cart-btn" id="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor principal -->
+    <main id="app" class="main-container">
+        <div id="page-content">
+            <!-- Contenido se carga dinámicamente -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sobre GameZone</h3>
+                <p>Tienda especializada en videojuegos con más de 10 años de experiencia. Ofrecemos los mejores precios, envío rápido y soporte técnico especializado.</p>
+                <div class="footer-links">
+                    <a href="#nosotros" data-page="nosotros">Nuestra Historia</a>
+                    <a href="#tiendas" data-page="tiendas">Tiendas Físicas</a>
+                    <a href="#trabaja" data-page="trabaja">Trabaja con Nosotros</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Ayuda</h3>
+                <div class="footer-links">
+                    <a href="#preguntas" data-page="preguntas">Preguntas Frecuentes</a>
+                    <a href="#envios" data-page="envios">Envíos y Devoluciones</a>
+                    <a href="#garantia" data-page="garantia">Garantía de Productos</a>
+                    <a href="#contacto" data-page="contacto">Contacto</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <div class="footer-links">
+                    <a href="#privacidad" data-page="privacidad">Política de Privacidad</a>
+                    <a href="#cookies" data-page="cookies">Política de Cookies</a>
+                    <a href="#terminos" data-page="terminos">Términos y Condiciones</a>
+                    <a href="#aviso" data-page="aviso">Aviso Legal</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2024 GameZone - Todos los derechos reservados</p>
+            <p>
+                <a href="#privacidad" data-page="privacidad">Política de privacidad</a> • 
+                <a href="#terminos" data-page="terminos">Términos y condiciones</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Modal del carrito -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <button class="modal-close">&times;</button>
+            <h2 class="modal-title"><i class="fas fa-shopping-cart"></i> Tu Carrito</h2>
+            <div class="cart-modal-body" id="cart-modal-body">
+                <!-- Contenido dinámico -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Login -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content login-modal-content">
+            <button class="modal-close">&times;</button>
+            <h2 class="modal-title"><i class="fas fa-user"></i> Iniciar Sesión</h2>
+            <div class="login-modal-body">
+                <div class="auth-card">
+                    <div class="auth-tabs" role="tablist">
+                        <button class="auth-tab active" data-target="#login-panel" role="tab" aria-selected="true">Iniciar Sesión</button>
+                        <button class="auth-tab" data-target="#register-panel" role="tab" aria-selected="false">Registrarse</button>
+                    </div>
+
+                    <div class="auth-panels">
+                        <div id="login-panel" class="auth-panel active" role="tabpanel">
+                            <form id="login-form">
+                                <div class="form-group">
+                                    <label for="login-email">Email</label>
+                                    <input type="email" id="login-email" class="form-control" placeholder="tu@email.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="login-password">Contraseña</label>
+                                    <input type="password" id="login-password" class="form-control" placeholder="Tu contraseña" required>
+                                </div>
+                                <div id="login-error" class="form-error" role="alert" aria-live="polite" style="display:none;">Credenciales no válidas</div>
+                                <div class="form-options">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="remember-me">
+                                        <span>Recordarme</span>
+                                    </label>
+                                    <a href="#recuperar" class="forgot-password">¿Olvidaste tu contraseña?</a>
+                                </div>
+                                <button type="submit" class="btn-submit">
+                                    <i class="fas fa-sign-in-alt"></i>
+                                    Iniciar Sesión
+                                </button>
+                            </form>
+                        </div>
+
+                        <div id="register-panel" class="auth-panel" role="tabpanel" style="display:none;">
+                            <form id="register-form">
+                                <div class="form-group">
+                                    <label for="reg-user">Usuario</label>
+                                    <input type="text" id="reg-user" class="form-control" placeholder="Nombre de usuario" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-nombre">Nombre</label>
+                                    <input type="text" id="reg-nombre" class="form-control" placeholder="Tu nombre" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-email">Correo</label>
+                                    <input type="email" id="reg-email" class="form-control" placeholder="tu@email.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-password">Contraseña</label>
+                                    <input type="password" id="reg-password" class="form-control" placeholder="Elige una contraseña" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-metodo">Método de pago</label>
+                                    <input type="text" id="reg-metodo" class="form-control" placeholder="p.ej. Tarjeta **** 4242">
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-direccion">Dirección</label>
+                                    <input type="text" id="reg-direccion" class="form-control" placeholder="Calle, Ciudad, CP">
+                                </div>
+                                <div style="display:flex; gap:0.5rem; margin-top:0.6rem;">
+                                    <button type="submit" class="btn-submit">Crear cuenta</button>
+                                </div>
+                            </form>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Producto (usado por SPA para ver detalles) -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content product-modal-content">
+            <button class="modal-close">&times;</button>
+            <h2 class="modal-title"><i class="fas fa-box-open"></i> Detalle del Producto</h2>
+            <div class="product-modal-body" id="product-modal-body">
+                <!-- Contenido dinámico de producto -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de confirmación genérica -->
+    <div id="confirm-modal" class="modal">
+        <div class="modal-content confirm-modal-content" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+            <button class="modal-close" id="confirm-close">&times;</button>
+            <div style="padding:1.25rem;">
+                <h3 id="confirm-title" style="margin:0 0 0.5rem 0;">Confirmación</h3>
+                <div id="confirm-message" style="color:#333;margin-bottom:1rem;">¿Confirmar acción?</div>
+                <div style="display:flex;gap:0.6rem;justify-content:flex-end;">
+                    <button class="btn-details" id="confirm-cancel">Cancelar</button>
+                    <button class="btn-submit" id="confirm-ok">Confirmar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts en orden correcto -->
+    <script src="spa.js"></script>
+    <script src="producto.js"></script>
+    <script src="init.js"></script>
+</body>
+</html>
